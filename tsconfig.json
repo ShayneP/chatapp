@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+
+    "target": "esnext",
+    "lib": ["esnext"],
+
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "resolveJsonModule": true,
+
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "exactOptionalPropertyTypes": true,
+    "forceConsistentCasingInFileNames": true,
+
+    // Don't type-check dependency declaration files.
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"]
+}

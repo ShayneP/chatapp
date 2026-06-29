@@ -1,0 +1,15 @@
+{
+  "name": "tcp-chat-node",
+  "version": "1.0.0",
+  "description": "Simple TCP chat application",
+  "type": "module",
+  "scripts": {
+    "client": "node src/client/index.ts",
+    "server": "node src/server/index.ts",
+    "client:watch": "node --watch src/client/index.ts",
+    "server:watch": "node --watch src/server/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  }
+}
